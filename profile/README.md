@@ -22,27 +22,13 @@ We have open-sourced both hardware and software aspects of our work, with an emp
 
 Anchored in Brooklyn and Montreal but with global roots, contributors and our team work in humanity-centered design, civic technology and disaster response:
 
-- [Adrián S Filho](https://directory.climatereframe.co.uk/directory/member/adrian-shankar-filho) 
-- [Dinesh Gajjar](https://dineshgajjar.com)
-- [Gandharv Patil](https://www.gandharvpatil.com)
-- [Ignacio Giménez Rebollo](https://slab.ocadu.ca/people/ignacio-giménez-rebollo)
-- [Jeffrey R Blum, PhD](https://cim.mcgill.ca/~jeffbl/)
-- [Jennie Phillips, PhD](https://jenniephillips.com)
-- [Jonah Model](https://jonahmodel.com)
-- [Jonathan Dahan](https://jonathan.is/)
-- [Katie J Mathews](https://www.thebalanceproject.life/blog/ai-amp-kids-what-happened-when-a-room-full-of-experts-educators-and-parents-got-honest)
-- [Lis Sulmont](https://www.linkedin.com/in/lissulmont)
-- [Lynn Pyfer](https://www.linkedin.com/in/lynn-canzano-pyfer)
-- [Manish Raje](https://in.linkedin.com/in/manish779)
-- [Marcio J Teixeira Jr](https://www.toptal.com/developers/resume/marcio-j-teixeira-jr)
-- [Matthew Malin](https://www.backstage.com/u/matthewmalin/)
-- [Mitchell Model, PhD](https://www.oreilly.com/pub/au/3752)
-- [Pascal E Fortin, PhD](https://pefortin.com)
-- [Peter Ogden](https://www.oando.studio)
-- [Ron van den Ouweland](https://rhonest.com/about.html)
-- [Subalekha Udayasankar](https://subalekha.com)
-- [Varun Adibhatla](https://www.linkedin.com/in/vr00n)
-- [Xinhe Feng](https://www.linkedin.com/in/xinhefeng)
+| | Software | AI | Hardware | Storytelling |
+| :--- | :--- | :--- | :--- | :--- |
+| **Production** | [Jonah Model](https://jonahmodel.com) | — | — | [Adrián S Filho](https://directory.climatereframe.co.uk/directory/member/adrian-shankar-filho) |
+| **Design** | [Xinhe Feng](https://www.linkedin.com/in/xinhefeng)<br>[Lis Sulmont](https://www.linkedin.com/in/lissulmont) | [Mitchell Model, PhD](https://www.oreilly.com/pub/au/3752) | [Ron van den Ouweland](https://rhonest.com/about.html) | [Peter Ogden](https://www.oando.studio) |
+| **Research** | [Ignacio Giménez Rebollo](https://slab.ocadu.ca/people/ignacio-giménez-rebollo) | [Jeffrey R Blum, PhD](https://cim.mcgill.ca/~jeffbl/) | [Pascal E Fortin, PhD](https://pefortin.com) | — |
+| **Engineering** | [Dinesh Gajjar](https://dineshgajjar.com)<br>[Manish Raje](https://in.linkedin.com/in/manish779) | [Gandharv Patil](https://www.gandharvpatil.com) | [Marcio J Teixeira Jr](https://www.toptal.com/developers/resume/marcio-j-teixeira-jr)<br>[Jonathan Dahan](https://jonathan.is/) | — |
+| **Impact** | [Jennie Phillips, PhD](https://jenniephillips.com) | [Katie J Mathews](https://www.thebalanceproject.life/blog/ai-amp-kids-what-happened-when-a-room-full-of-experts-educators-and-parents-got-honest)<br>[Varun Adibhatla](https://www.linkedin.com/in/vr00n) | [Lynn Pyfer](https://www.linkedin.com/in/lynn-canzano-pyfer)<br>[Matthew Malin](https://www.backstage.com/u/matthewmalin/) | [Subalekha Udayasankar](https://subalekha.com) |
 
 
 ## Special Acknowledgments
