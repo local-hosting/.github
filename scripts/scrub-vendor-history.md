@@ -1,6 +1,6 @@
 # Scrub vendor names from git history (local-hosting org)
 
-**Policy:** `local-hosting/*` repos must not contain banned vendor product names in committed files or commit messages. Agent rule: user `~/.cursor/rules/no-corio-fieldwise-local-hosting.mdc`.
+**Policy:** `local-hosting/*` repos must not contain banned vendor product names in committed files or commit messages. Enforcement lives in the maintainer's user Cursor rules, not in org package repos.
 
 ## Before merge (PR branches)
 
