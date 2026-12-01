@@ -1,0 +1,69 @@
+# Desk layout for ~/Documents/GitHub/local-hosting
+#   foothold desk sync --file .github/foothold/desk.repos.yaml --cwd ~/Documents/GitHub/local-hosting
+#
+# Keys are on-disk paths relative to the desk root (sibling git checkouts).
+repositories:
+  ai-local:
+    type: git
+    url: https://github.com/local-hosting/ai-local.git
+    version: main
+  airframe:
+    type: git
+    url: https://github.com/local-hosting/airframe.git
+    version: main
+  airlink:
+    type: git
+    url: https://github.com/local-hosting/airlink.git
+    version: main
+  composer:
+    type: git
+    url: https://github.com/local-hosting/composer.git
+    version: main
+  did:
+    type: git
+    url: https://github.com/local-hosting/did.git
+    version: main
+  geokit:
+    type: git
+    url: https://github.com/local-hosting/geokit.git
+    version: main
+  geokit-swift:
+    type: git
+    url: https://github.com/local-hosting/geokit-swift.git
+    version: main
+  geotypes:
+    type: git
+    url: https://github.com/local-hosting/geotypes.git
+    version: main
+  logger:
+    type: git
+    url: https://github.com/local-hosting/logger.git
+    version: main
+  render:
+    type: git
+    url: https://github.com/local-hosting/render.git
+    version: main
+  river-twinfile:
+    type: git
+    url: https://github.com/local-hosting/river-twinfile.git
+    version: main
+  sensor-protobuf:
+    type: git
+    url: https://github.com/local-hosting/sensor-protobuf.git
+    version: main
+  spatial-ai:
+    type: git
+    url: https://github.com/local-hosting/spatial-ai.git
+    version: main
+  spool:
+    type: git
+    url: https://github.com/local-hosting/spool.git
+    version: main
+  twinfile:
+    type: git
+    url: https://github.com/local-hosting/twinfile.git
+    version: main
+  vercel-site:
+    type: git
+    url: https://github.com/local-hosting/vercel-site.git
+    version: main

@@ -1,0 +1,15 @@
+{
+  "_doc": "Desk-level scopes for ~/Documents/GitHub/local-hosting. Point FOOTHOLD_SCOPES_PATH here (or symlink ~/.config/foothold/consumer-scopes.json). Do not copy into each product repo.",
+  "registryOnlyEnv": ["CONSUMER_REGISTRY_ONLY"],
+  "scopes": {
+    "@local-hosting": {
+      "registry": "https://npm.pkg.github.com"
+    },
+    "@twinfile": {
+      "registry": "https://npm.pkg.github.com"
+    },
+    "@westlane": {
+      "registry": "https://npm.pkg.github.com"
+    }
+  }
+}

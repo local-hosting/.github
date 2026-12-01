@@ -1,0 +1,7 @@
+{
+  "_doc": "foothold scan --config .github/foothold/org-scan.json (from desk root)",
+  "depth": 1,
+  "roots": [
+    "."
+  ]
+}
