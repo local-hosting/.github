@@ -5,7 +5,7 @@
 | SSoT | Scopes / clone map / org-scan live **only** here |
 | No copies | Do **not** add `consumer-scopes.json` or `consumerInstall` / `devRegistry` into product repos |
 | Laptop | `foothold install` (portals siblings). Symlink or `FOOTHOLD_SCOPES_PATH` → this `consumer-scopes.json` |
-| CI | `uses: westlane/foothold/.github/actions/installfcfa618e28bf5877f60e9fec1b1735686efc` (+ matching `scan@…`); no sibling checkout PAT |
+| CI | `uses: westlane/foothold/.github/actions/install@42e0c0066905776ec0b7c174f4987ffa0d7be872` (+ matching `scan@…`); no sibling checkout PAT |
 | Scan | `foothold scan --config .github/foothold/org-scan.json` from desk root |
 | Neutrality | No product-host names in committed org/desk files |
 
